@@ -1,0 +1,2 @@
+# Service-Accessibility-Index-Travel-Time-Mapping-to-Essential-Services
+The Service Accessibility Index is a comprehensive geospatial analysis tool that measures and visualizes access to essential services (hospitals, schools, and markets) using network analysis and isochrone mapping techniques. This tool supports evidence-based urban planning and policy decisions by quantifying spatial accessibility patterns 
